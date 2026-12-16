@@ -1,6 +1,6 @@
 [submodule "jacdac-ts"]
 	path = jacdac-ts
-	url = https://github.com/Flynsky/jacdac-ts-bleFIX
+	url = https://github.com/calliope-edu/jacdac-ts-bleFIX
 	branch = calliope-ble
 [submodule "react-jacdac"]
 	path = react-jacdac
