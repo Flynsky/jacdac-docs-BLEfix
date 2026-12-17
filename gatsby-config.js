@@ -1,8 +1,9 @@
 const { identifierToUrlPath } = require(`./jacdac-ts/dist/jacdac.cjs`)
 
 const maxImageWidth = 800
-const siteUrl = "https://jacdac.github.io"
-const pathPrefix = "/jacdac-docs"
+// Overridable so the site can be hosted elsewhere, e.g. under /<repo>/dashboard on GitHub Pages
+const siteUrl = process.env.JACDAC_SITE_URL || "https://jacdac.github.io"
+const pathPrefix = process.env.JACDAC_PATH_PREFIX || "/jacdac-docs"
 
 const wsl = !!process.env.WSL_DISTRO_NAME || !!process.env.CODESPACE_NAME
 const offline = !!process.env.JACDAC_OFFLINE
